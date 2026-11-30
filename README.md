@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated typing header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there%2C+I'm+Mouhib+Benzina+%F0%9F%91%8B;Full-Stack+Developer;Computer+Science+Student;Building+things+that+matter+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there%2C+I'm+Mouhib+Benzina+%F0%9F%91%8B;Full-Stack+Developer;3rd+Year+DSI+Student;Building+things+that+matter+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 </div>
 
@@ -9,7 +9,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science student at **ISET de Zaghouan** 🇹🇳 — heading into my **PFE (Final Year Project)** next year
+- 🎓 3rd-year **DSI** student at **ISET de Zaghouan** 🇹🇳 — currently doing my **PFE (Final Year Project)**
 - 🌱 Currently deepening my skills in **system design**, **AI integration**, and **cloud deployment**
 - 🔭 Building full-stack web applications with a focus on clean architecture
 - 🇹🇳 Passionate about building tools that solve **real problems in Tunisia**
