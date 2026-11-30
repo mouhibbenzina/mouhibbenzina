@@ -55,31 +55,36 @@
 
 ### 🚀 Featured Projects
 
+<!-- PROJECTS:START -->
 #### 🇹🇳 Built for Tunisia
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [🛍️ **ClickTN**](https://github.com/mouhibbenzina/clicktn) — [📦 APK](https://github.com/mouhibbenzina/clicktn/releases/latest) | Native Android e-commerce app: FR/EN catalog, cart, sandbox checkout, private orders, admin dashboard and Firebase sync | C# · .NET MAUI · Firebase |
-| [♻️ **CleanTun**](https://github.com/mouhibbenzina/cleantun) — [🔴 Live demo](https://cleantun.vercel.app) | Citizen waste-reporting platform: report waste with photo + GPS, interactive map, status tracking, gamification & admin dashboard | React · Leaflet · Express · SQLite |
-| [🏘️ **Hawma**](https://github.com/mouhibbenzina/hawma) | Bilingual community platform to share and filter neighborhood issues across all 24 Tunisian governorates | React · Express · MongoDB · Docker |
-| [📊 **TounsiData**](https://github.com/mouhibbenzina/tounsidata) | Lightweight Python CLI to explore Tunisia's national open-data catalog (CKAN API) | Python 3.10+ |
+| [🛍️ **clicktn**](https://github.com/mouhibbenzina/clicktn) — [📦 APK](https://github.com/mouhibbenzina/clicktn/releases/latest) | Native .NET MAUI e-commerce app for Tunisia — FR/EN catalog, cart, sandbox checkout, private orders, admin dashboard and Firebase sync. | C# · .NET MAUI · Firebase |
+| [♻️ **cleantun**](https://github.com/mouhibbenzina/cleantun) — [🔗 Demo](https://cleantun.vercel.app) | Citizen waste-reporting platform for Tunisia — photo + GPS reports, interactive map, status tracking, leaderboard and admin dashboard. React · Leaflet · Express · SQLite. | React · Leaflet · Express · SQLite |
+| [🏘️ **hawma**](https://github.com/mouhibbenzina/hawma) | Bilingual community platform to report and follow neighbourhood issues across Tunisia's 24 governorates — React · Express · MongoDB · Docker. | React · Express · MongoDB · Docker |
+| [📊 **tounsidata**](https://github.com/mouhibbenzina/tounsidata) | Lightweight Python CLI to explore Tunisia's national open-data catalog (CKAN API) — no external dependencies (Python 3.10+). | Python 3.10+ |
 
 #### 🌍 Apps & Platforms
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [🏟️ **Club Africain Fan App**](https://github.com/mouhibbenzina/club-africain-app) | Official CATV fan mobile application | React Native (Expo) · TypeScript |
-| [🧠 **NexaQuiz (ZribaIQ)**](https://github.com/mouhibbenzina/ZribaIQ) — [🔴 Live demo](https://zribaiq.onrender.com) | Quiz platform with 327 curated questions across 26 topics, difficulty levels, timers and a session leaderboard | Symfony 6.4 · PHP · Docker |
-| [🔍 **CodeReview**](https://github.com/mouhibbenzina/codereview-frontend) — [backend](https://github.com/mouhibbenzina/codereview-backend) | Classroom code-review platform with Gemini AI feedback, grading and live comments | Node.js · React · MongoDB · Gemini |
-| [📖 **Islam Guide**](https://github.com/mouhibbenzina/islam-guide) — [frontend](https://github.com/mouhibbenzina/islam-guide-frontend) | Trilingual Islamic reference with AI Q&A, community questions and testimonies | React · Express · MongoDB · Gemini |
+| [🏟️ **club-africain-app**](https://github.com/mouhibbenzina/club-africain-app) — [🔗 Demo](https://club-africain-app.vercel.app) | Official supporters app for Club Africain (CATV) — React Native (Expo) and TypeScript. | React Native (Expo) · TypeScript |
+| [🧠 **ZribaIQ**](https://github.com/mouhibbenzina/ZribaIQ) — [🔗 Demo](https://zribaiq.onrender.com) | NexaQuiz — Symfony quiz platform with 327 curated questions across 26 topics, difficulty levels, timers and a session leaderboard. Docker-ready. | Symfony 6.4 · PHP · Docker |
+| [🔍 **codereview-frontend**](https://github.com/mouhibbenzina/codereview-frontend) — [🔗 Demo](https://codereview-frontend.vercel.app) | React client for a classroom code-review platform — submissions, Gemini AI feedback, grading, charts and live comments. | React · Express · MongoDB · Gemini |
+| [🔍 **codereview-backend**](https://github.com/mouhibbenzina/codereview-backend) — [🔗 Demo](https://codereview-frontend.vercel.app) | AI-assisted code review API for classrooms — Gemini reviews, JWT auth, MongoDB and Socket.IO live comments. Pairs with codereview-frontend. | Node.js · MongoDB · Socket.IO · Gemini |
+| [📖 **islam-guide**](https://github.com/mouhibbenzina/islam-guide) — [🔗 Demo](https://islam-guide.vercel.app) | Express + MongoDB API for a trilingual Islamic reference — curated content, Sheikh AI chat with Gemini, community Q&A and testimonies. | Express · MongoDB · Gemini |
+| [📖 **islam-guide-frontend**](https://github.com/mouhibbenzina/islam-guide-frontend) — [🔗 Demo](https://islam-guide.vercel.app) | Trilingual React frontend for Islam Guide — 14 content sections, community Q&A, testimonies and a Gemini-powered AI assistant. | React · JavaScript |
 
 #### 🎓 Academic & Practice
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [🛒 **App Orders**](https://github.com/mouhibbenzina/app_orders) | Supplier access management system (LACROIX ELECTRONICS Tunisie) — web PWA + React Native app | Node.js · Express · SQLite · React Native |
-| [🏛️ **Gestion des Clubs**](https://github.com/mouhibbenzina/gestion_des_clubs) | Club and event management platform for ISET Zaghouan, with role-based dashboards | PHP · Symfony · MySQL · Twig |
-| [🍽️ **ISET Restaurant**](https://github.com/mouhibbenzina/iset-restaurant) — [frontend](https://github.com/mouhibbenzina/Frontend-resto) | Restaurant web application (academic project) | Node.js · Express · React |
+| [🛒 **app_orders**](https://github.com/mouhibbenzina/app_orders) | Supplier access management for LACROIX ELECTRONICS Tunisie — Express + SQLite API, installable admin PWA and a React Native app with real-time updates. | Node.js · Express · SQLite · React Native |
+| [🏛️ **gestion_des_clubs**](https://github.com/mouhibbenzina/gestion_des_clubs) | Student club and event management for ISET Zaghouan — memberships, recruitment, approvals and role-based dashboards. Symfony · PHP · MySQL. | PHP · Symfony · MySQL · Twig |
+| [🍽️ **iset-restaurant**](https://github.com/mouhibbenzina/iset-restaurant) — [🔗 Demo](https://iset-restaurant.vercel.app) | Restaurant platform for ISET Zaghouan — menu by service, orders, reservations and a Ramadan mode with Sahour/Iftar dishes. Express + Vite. | Node.js · Express · React |
+| [🍽️ **Frontend-resto**](https://github.com/mouhibbenzina/Frontend-resto) | React + Vite frontend for a student restaurant — daily menu, reservations with QR codes and an admin dashboard (ISET academic project). | React · Vite |
+<!-- PROJECTS:END -->
 
 ---
 
