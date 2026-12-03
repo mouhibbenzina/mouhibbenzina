@@ -84,6 +84,12 @@
 | [🏛️ **gestion_des_clubs**](https://github.com/mouhibbenzina/gestion_des_clubs) | Student club and event management for ISET Zaghouan — memberships, recruitment, approvals and role-based dashboards. Symfony · PHP · MySQL. | PHP · Symfony · MySQL · Twig |
 | [🍽️ **iset-restaurant**](https://github.com/mouhibbenzina/iset-restaurant) — [🔗 Demo](https://iset-restaurant.vercel.app) | Restaurant platform for ISET Zaghouan — menu by service, orders, reservations and a Ramadan mode with Sahour/Iftar dishes. Express + Vite. | Node.js · Express · React |
 | [🍽️ **Frontend-resto**](https://github.com/mouhibbenzina/Frontend-resto) | React + Vite frontend for a student restaurant — daily menu, reservations with QR codes and an admin dashboard (ISET academic project). | React · Vite |
+
+#### 📦 More projects
+
+| Project | Description | Stack |
+|--------|-------------|-------|
+| [📦 **NetWatch**](https://github.com/mouhibbenzina/NetWatch) | Integrated network monitoring and IT service information system for asset tracking, uptime checks, and incident management | — |
 <!-- PROJECTS:END -->
 
 ---
