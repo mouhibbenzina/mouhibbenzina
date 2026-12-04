@@ -89,7 +89,7 @@
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [📦 **NetWatch**](https://github.com/mouhibbenzina/NetWatch) | Integrated network monitoring and IT service information system for asset tracking, uptime checks, and incident management | — |
+| [📦 **NetWatch**](https://github.com/mouhibbenzina/NetWatch) | NetWatch — Integrated network monitoring & IT service information system (assets, incidents, alerts, reports) built with Node.js, React, and PostgreSQL. | Docker · Express · Incident Management |
 <!-- PROJECTS:END -->
 
 ---
