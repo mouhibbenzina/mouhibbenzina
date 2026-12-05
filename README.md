@@ -89,6 +89,31 @@
 
 | Project | Description | Stack |
 |--------|-------------|-------|
+| [📦 **RESSOURCES-ISETZ**](https://github.com/mouhibbenzina/RESSOURCES-ISETZ) | Ressources ISET Zaghouan (DSI, RSI, TI, stages) - usage personnel | Iset Zaghouan · Ressources |
+| [📦 **ISET-ZAGHOUAN**](https://github.com/mouhibbenzina/ISET-ZAGHOUAN) | Institut Supérieur des Études Technologiques de Zaghouan (ISETZ) · Espace GitHub de la communauté étudiante | Community · Iset · Iset Zaghouan |
+| [📦 **TP-Management**](https://github.com/mouhibbenzina/TP-Management) | Management de l'innovation - ISET Zaghouan | Iset Zaghouan · Management · Tp |
+| [📦 **RESSOURCES-RSI**](https://github.com/mouhibbenzina/RESSOURCES-RSI) | Ressources RSI (RSI 21, RSI 31) - ISET Zaghouan | Iset Zaghouan · Rsi |
+| [📦 **RESSOURCES-TI**](https://github.com/mouhibbenzina/RESSOURCES-TI) | Ressources TI (2021-22, 2023-24) - ISET Zaghouan | Iset Zaghouan · Ti |
+| [📦 **RESSOURCES-DSI**](https://github.com/mouhibbenzina/RESSOURCES-DSI) | Ressources DSI (DSI 22, DSI 32) - ISET Zaghouan | Dsi · Iset Zaghouan |
+| [📦 **RESSOURCES-STAGES**](https://github.com/mouhibbenzina/RESSOURCES-STAGES) | Stages et ressources diverses - ISET Zaghouan | Iset Zaghouan · Stages |
+| [📦 **TP-API**](https://github.com/mouhibbenzina/TP-API) | TP API REST - ISET Zaghouan | Android |
+| [📦 **TP-Express**](https://github.com/mouhibbenzina/TP-Express) | TP Express JS - ISET Zaghouan | Express · Node.js |
+| [📦 **TP-IA-DataScience**](https://github.com/mouhibbenzina/TP-IA-DataScience) | TP IA et Data Science - ISET Zaghouan | Data Science · Ia |
+| [📦 **TP-Virtualisation**](https://github.com/mouhibbenzina/TP-Virtualisation) | TP Virtualisation et Cloud - ISET Zaghouan | Cloud · Docker · Virtualisation |
+| [📦 **TP-Symfony**](https://github.com/mouhibbenzina/TP-Symfony) | TP Symfony - ISET Zaghouan | PHP · Symfony |
+| [📦 **TP-Angular**](https://github.com/mouhibbenzina/TP-Angular) | TP Angular - ISET Zaghouan | Angular |
+| [📦 **TP-Java**](https://github.com/mouhibbenzina/TP-Java) | TP Java et POO - ISET Zaghouan | Java · Poo |
+| [📦 **TP-SOA**](https://github.com/mouhibbenzina/TP-SOA) | TP SOA et Web Services - ISET Zaghouan | Iset Zaghouan · Soa · Tp |
+| [📦 **TP-SGBD**](https://github.com/mouhibbenzina/TP-SGBD) | TP SGBD - ISET Zaghouan | Base De Donnees · Iset Zaghouan · Sgbd |
+| [📦 **TP-React**](https://github.com/mouhibbenzina/TP-React) | TP React JS - ISET Zaghouan | Iset Zaghouan · JavaScript · React |
+| [📦 **TP-PowerBI**](https://github.com/mouhibbenzina/TP-PowerBI) | TP Power BI - ISET Zaghouan | Power Bi |
+| [📦 **TP-Mobile**](https://github.com/mouhibbenzina/TP-Mobile) | TP DÃ©veloppement Mobile (Android & MAUI) - ISET Zaghouan | Android · Iset Zaghouan · Maui |
+| [📦 **TP-MethodologieConception**](https://github.com/mouhibbenzina/TP-MethodologieConception) | TP Methodologie de conception (Scrum) - ISET Zaghouan | Methodologie · Scrum |
+| [📦 **TP-GenerativeIA**](https://github.com/mouhibbenzina/TP-GenerativeIA) | TP IA GÃ©nÃ©rative et RAG - ISET Zaghouan | Ia Generative · Iset Zaghouan · Rag |
+| [📦 **TP-DotNetMAUI**](https://github.com/mouhibbenzina/TP-DotNetMAUI) | TP .NET MAUI - ISET Zaghouan | Dotnet · Iset Zaghouan · Maui |
+| [📦 **TP-BigData**](https://github.com/mouhibbenzina/TP-BigData) | TP Big Data - ISET Zaghouan | Big Data · Hadoop · Iset Zaghouan |
+| [📦 **TP-ArchLogicielle**](https://github.com/mouhibbenzina/TP-ArchLogicielle) | TP Architecture Logicielle - ISET Zaghouan | Architecture Logicielle · Iset Zaghouan · Tp |
+| [📦 **TP-ArchLog**](https://github.com/mouhibbenzina/TP-ArchLog) | TP Architecture Logicielle - ISET Zaghouan | Architecture Logicielle · Iset Zaghouan · Tp |
 | [📦 **NetWatch**](https://github.com/mouhibbenzina/NetWatch) | NetWatch — Integrated network monitoring & IT service information system (assets, incidents, alerts, reports) built with Node.js, React, and PostgreSQL. | Docker · Express · Incident Management |
 <!-- PROJECTS:END -->
 
